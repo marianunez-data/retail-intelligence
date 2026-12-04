@@ -198,3 +198,7 @@ Built in milestones, each tracked as an issue and delivered through a pull reque
 ## Data and license
 
 Data: [UCI Online Retail II](https://doi.org/10.24432/C5CG6D) (Chen, 2012, CC BY 4.0) and [dunnhumby *Breakfast at the Frat*](https://www.dunnhumby.com/source-files/) (downloaded by the pipeline, never redistributed; only aggregated results are committed). Code: MIT License.
+
+---
+
+**Maria Camila Gonzalez Nuñez** · [GitHub](https://github.com/marianunez-data) · [LinkedIn](https://www.linkedin.com/in/marianunez-data) · [Portfolio](https://marianunez-data.github.io)
